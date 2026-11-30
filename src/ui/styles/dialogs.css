@@ -1,0 +1,220 @@
+.dialog {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0;
+  width: min(30rem, calc(100vw - 1.5rem));
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.55);
+}
+
+.dialog::backdrop {
+  background: rgba(15, 12, 8, 0.5);
+}
+
+.dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1.2rem 1.3rem 1.1rem;
+}
+
+.dialog-title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.dialog-subtitle {
+  font-size: 0.74rem;
+  font-weight: 650;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: -0.4rem;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.side-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+@media (max-width: 26rem) {
+  .side-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.side-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.side-field legend,
+.field > label {
+  font-weight: 650;
+  margin-bottom: 0.35rem;
+  padding: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-small);
+  overflow: hidden;
+}
+
+.segmented input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.segmented label {
+  text-align: center;
+  padding: 0.38rem 0.5rem;
+  cursor: pointer;
+  font-weight: 550;
+}
+
+.segmented input:checked + label {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.segmented input:focus-visible + label {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+.select,
+.number-input {
+  font: inherit;
+  color: var(--ink);
+  background: var(--page);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-small);
+  padding: 0.38rem 0.5rem;
+}
+
+.select:disabled {
+  opacity: 0.45;
+}
+
+.number-input {
+  width: 5rem;
+}
+
+.custom-clock {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+}
+
+.form-error {
+  color: var(--error-ink);
+  font-size: 0.88rem;
+}
+
+.form-error:empty {
+  display: none;
+}
+
+.theme-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.theme-row input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.theme-swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.45rem 0.3rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-small);
+  font-size: 0.84rem;
+  cursor: pointer;
+  /* The swatch carries its own data-theme, so reset to the dialog's colours for the label. */
+  color: inherit;
+}
+
+.theme-row input:checked + .theme-swatch {
+  border-color: var(--focus);
+}
+
+.theme-row input:focus-visible + .theme-swatch {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.swatch-board {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 5px;
+  border: 3px solid var(--board-edge);
+  background: conic-gradient(var(--sq-dark) 25%, var(--sq-light) 0 50%, var(--sq-dark) 0 75%, var(--sq-light) 0) 0 0 / 50% 50%;
+}
+
+.toggle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.toggle input {
+  margin-top: 0.25rem;
+  accent-color: var(--accent);
+  width: 1rem;
+  height: 1rem;
+}
+
+.toggle-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.toggle-label {
+  font-weight: 600;
+}
+
+.toggle-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}

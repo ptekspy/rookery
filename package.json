@@ -1,0 +1,26 @@
+{
+  "name": "rookery",
+  "version": "0.1.0",
+  "description": "A chess application with a complete UI and tooling, waiting for its engine.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "perft": "tsx src/cli/perft.ts",
+    "tournament": "tsx src/cli/tournament.ts",
+    "bench": "tsx src/cli/bench.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

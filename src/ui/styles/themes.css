@@ -1,0 +1,141 @@
+/*
+ * Each theme defines the page chrome and the board together, so a theme is
+ * a single attribute on <html>. Swatches in the settings dialog reuse the
+ * same variables by carrying their own data-theme attribute.
+ */
+:root,
+[data-theme='walnut'] {
+  --page: #f4efe6;
+  --surface: #fffaf1;
+  --surface-hover: #f6ecdc;
+  --ink: #2b2118;
+  --muted: #7a6a58;
+  --line: #e2d5c0;
+  --line-strong: #c9b697;
+  --accent: #8a4b23;
+  --accent-strong: #6f3a18;
+  --on-accent: #fff7ea;
+  --focus: #b3541e;
+  --warn-bg: #fdecc8;
+  --warn-ink: #5c3d05;
+  --warn-line: #e6b450;
+  --error-bg: #fbe0d8;
+  --error-ink: #6e1f0f;
+  --result-bg: #e9efdf;
+  --result-ink: #27381b;
+  --sq-light: #ecd9b5;
+  --sq-dark: #a9744a;
+  --sq-select: rgba(246, 201, 14, 0.62);
+  --sq-last: rgba(214, 178, 38, 0.42);
+  --sq-check: rgba(214, 48, 30, 0.85);
+  --sq-hint: rgba(40, 28, 12, 0.28);
+  --coord-on-light: #8c5f3b;
+  --coord-on-dark: #f1e2c4;
+  --piece-white: #fffdf7;
+  --piece-white-edge: #3a2a1c;
+  --piece-black: #2a211b;
+  --piece-black-edge: #e9dcc6;
+  --board-edge: #5d3d24;
+}
+
+[data-theme='slate'] {
+  --page: #eef1f4;
+  --surface: #ffffff;
+  --surface-hover: #f0f3f7;
+  --ink: #1d2733;
+  --muted: #66727f;
+  --line: #d9dfe6;
+  --line-strong: #b6c0cc;
+  --accent: #2f5d8a;
+  --accent-strong: #234a70;
+  --on-accent: #f5f9fd;
+  --focus: #2f6fb0;
+  --warn-bg: #fff1cf;
+  --warn-ink: #56400a;
+  --warn-line: #dcb24c;
+  --error-bg: #fde2e0;
+  --error-ink: #6d1a16;
+  --result-bg: #e1ecf5;
+  --result-ink: #173550;
+  --sq-light: #dfe5ec;
+  --sq-dark: #7d93a8;
+  --sq-select: rgba(92, 190, 220, 0.6);
+  --sq-last: rgba(110, 196, 190, 0.42);
+  --sq-check: rgba(212, 52, 44, 0.85);
+  --sq-hint: rgba(18, 32, 48, 0.26);
+  --coord-on-light: #5d7389;
+  --coord-on-dark: #eaf0f5;
+  --piece-white: #ffffff;
+  --piece-white-edge: #26323f;
+  --piece-black: #1f2832;
+  --piece-black-edge: #dfe6ee;
+  --board-edge: #4c6073;
+}
+
+[data-theme='meadow'] {
+  --page: #f1f4ea;
+  --surface: #fcfdf7;
+  --surface-hover: #eef2e2;
+  --ink: #1f2a1c;
+  --muted: #647060;
+  --line: #d8dfc9;
+  --line-strong: #b4c0a0;
+  --accent: #3f6b34;
+  --accent-strong: #2f5326;
+  --on-accent: #f6fbf1;
+  --focus: #3d7a2d;
+  --warn-bg: #fbefc6;
+  --warn-ink: #50400a;
+  --warn-line: #d5b243;
+  --error-bg: #fbe1da;
+  --error-ink: #6a1d10;
+  --result-bg: #e2eed9;
+  --result-ink: #223a18;
+  --sq-light: #eeeed2;
+  --sq-dark: #6f9552;
+  --sq-select: rgba(245, 235, 80, 0.65);
+  --sq-last: rgba(226, 226, 70, 0.45);
+  --sq-check: rgba(214, 48, 30, 0.85);
+  --sq-hint: rgba(20, 36, 12, 0.27);
+  --coord-on-light: #5c7d43;
+  --coord-on-dark: #f1f2da;
+  --piece-white: #ffffff;
+  --piece-white-edge: #26301f;
+  --piece-black: #20261d;
+  --piece-black-edge: #e4ead8;
+  --board-edge: #43602f;
+}
+
+[data-theme='midnight'] {
+  --page: #14171c;
+  --surface: #1d2229;
+  --surface-hover: #272e38;
+  --ink: #e6e9ee;
+  --muted: #939dab;
+  --line: #2f3742;
+  --line-strong: #46515f;
+  --accent: #d79a3c;
+  --accent-strong: #e7af56;
+  --on-accent: #1c1407;
+  --focus: #f0b860;
+  --warn-bg: #3a2f14;
+  --warn-ink: #f6dfa6;
+  --warn-line: #8a6a1f;
+  --error-bg: #3d1d1a;
+  --error-ink: #f6c8c0;
+  --result-bg: #1f3040;
+  --result-ink: #cfe3f5;
+  --sq-light: #8f9bb0;
+  --sq-dark: #47556b;
+  --sq-select: rgba(231, 175, 86, 0.6);
+  --sq-last: rgba(215, 154, 60, 0.38);
+  --sq-check: rgba(232, 70, 54, 0.88);
+  --sq-hint: rgba(8, 12, 18, 0.38);
+  --coord-on-light: #3c485b;
+  --coord-on-dark: #c3ccd9;
+  --piece-white: #f6f7f9;
+  --piece-white-edge: #10151c;
+  --piece-black: #12161c;
+  --piece-black-edge: #a9b4c4;
+  --board-edge: #0b0e12;
+}
